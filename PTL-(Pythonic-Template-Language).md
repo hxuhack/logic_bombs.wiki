@@ -36,20 +36,20 @@ In PTL, we enclose variables or function calls with "{<" and ">}". For example {
 
 ### Instant values
 To use an instant variable in PTL, you should following rules:
-- Integer: An integer number followed by small letter d, for example, {<1d>}
-- Float: An float point number followed by small letter f, for example, {<2.1f>}
-- String: Enclosed by " and ", for example, {<"test">}
+- Integer: An integer number followed by small letter d, for example, `{<1d>}`
+- Float: An float point number followed by small letter f, for example, `{<2.1f>}`
+- String: Enclosed by " and ", for example, `{<"test">}`
 
 ### Statements
 There are three types of statements in PTL: control flow statements, expression statements, string statements.
 #### Control flow statements
-Like python, PTL provides a same experience with control flow. You can feel free to use "if", "elif", "else", "while", "for".
+Like python, PTL provides a same experience with control flow. You can feel free to use `if`, `elif`, `else`, `while`, `for`.
 
 #### Expression statements
-You can assign value to a new variable without declaration. Just use "=" to assign a result to a new variable.
+You can assign value to a new variable without declaration. Just use `=` to assign a result to a new variable.
 
 ### String statements
-String statements can contain variables and it will be replaced by variables' value. The results of the string statement will be combined and returned as plain text. If you want to have "=" in string statements, please "\=" instead. Or it will be recognized as expression statements.
+String statements can contain variables and it will be replaced by variables' value. The results of the string statement will be combined and returned as plain text. If you want to have `=` in string statements, please `\=` instead. Or it will be recognized as expression statements.
 
 ### Initial values
 When you are trying to generate text from a template, you must provide initial values for variables used without assignment. When you are writing your own script, do handle this properly, or it can raise KeyError.

@@ -16,7 +16,7 @@ python3 compile.py -h
 for more details. And its config file locates at config/compile.json
 
 ### Compile and run it with different test tools
-Compile dependency first, then run
+Compile dependencies first, then run
 ```shell
 python3 run_test.py
 ```

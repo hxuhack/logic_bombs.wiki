@@ -4,12 +4,14 @@
 - Return value should use pre-defined value in header file **a_tester.h**
 
 Here is an example:
+- Change function's name
+- Remove main function
 
 ```C
 // Original file
 #include <stdio.h>
 
-int sym_checker(int i) {
+int test(int i) {
     int a[] = {1, 2, 3, 4, 5, 6};
 
     if (a[i] > 6) {
@@ -34,7 +36,7 @@ int main(int argc, char**argv) {
 #include <stdio.h>
 #include "a_tester.h"
 
-int sym_checker(int i) {
+int logic_bomb(int i) {
     int a[] = {1, 2, 3, 4, 5, 6};
 
     if (a[i] > 6) {
@@ -48,6 +50,9 @@ int sym_checker(int i) {
 ```
 
 Here is another example requires divide one file into two:
+- Change function's name
+- Remove main function
+- Split file
 
 ```c
 // Original file
@@ -73,7 +78,7 @@ int main(int argc, char** argv) {
 // File 1
 #include "a_tester.h"
 
-int sym_checker(int a) {
+int logic_bomb(int a) {
     if (3 * a < 0 && a > 0)
         return BOMB_ENDING;
     else
@@ -85,7 +90,7 @@ int sym_checker(int a) {
 // File 2
 #include "a_tester.h"
 
-int sym_checker(int a) {
+int logic_bomb(int a) {
     int b = 2147483640;
 
     if (a + b < 0 && a > 0)

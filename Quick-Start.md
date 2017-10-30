@@ -1,7 +1,3 @@
-Welcome to the logic_bombs wiki!
-
-
-# Quick Start
 This project consists of a logic-bomb data set and a building framework. Which allows you to build test cases for you tools.
 
 ## Basic ideas

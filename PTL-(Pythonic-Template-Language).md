@@ -47,7 +47,7 @@ Like python, PTL provides a same experience with control flow. You can feel free
 #### Expression statements
 You can assign value to a new variable without declaration. Just use `=` to assign a result to a new variable.
 
-### String statements
+#### String statements
 String statements can contain variables and it will be replaced by variables' value. The results of the string statement will be combined and returned as plain text. If you want to have `=` in string statements, please use `\=` instead. Or it will be recognized as expression statements.
 
 ### Initial values

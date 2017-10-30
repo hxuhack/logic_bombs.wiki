@@ -1,7 +1,6 @@
 # Overview
 ## At a glance
 PTL is a python-like script language to generate a readable file from template, which support some [functions] defined in python. Here is an simple example:
-
 ```c
 // Template we used
 int main() {

@@ -1,4 +1,4 @@
-# Principles
+## Principles
 - Each file contains only one **test** function.
 - Test function only have two return value with signed integer type.
 - Return value should use pre-defined value in header file **a_tester.h**
@@ -97,5 +97,14 @@ int logic_bomb(int a) {
         return BOMB_ENDING;
     else
         return NORMAL_ENDING;
+}
+```
+## Attention for strings
+If your logic bomb function's parameters contain type `char*`, you need provide an expected string length for EACH `char*` variables. Just put length in a json dict and place it before function implementation as comment, framework will recognize it.
+For example:
+```c
+// {"s":{"length": 16}}
+int logic_bomb(char* s) {
+    // Do something with s
 }
 ```
